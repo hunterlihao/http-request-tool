@@ -84,4 +84,4 @@ npx tauri build
 
 ## 许可
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
